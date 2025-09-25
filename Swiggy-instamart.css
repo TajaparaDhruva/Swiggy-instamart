@@ -1,0 +1,79 @@
+.Home-page{
+    margin: 20px 50px 20px 50px;
+}
+.navbar{
+    height: 50px;
+    width: 1000px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    
+
+}
+.location-icon{
+    height:30px;
+    width: 30px;
+    background-color: blue;
+    border-radius:5px;
+}
+.location1{
+    color: blue;
+    font-size: 13px;
+    font-weight: bolder;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.area{
+    font-size: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    opacity: 0.7;
+}
+.profile{
+    height: 50px;
+    width: 30px;
+    display: flex;
+    justify-content: end;
+}
+.profile img{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+input{
+    height: 40px;
+    width: 100%;
+    border: 1.5px solid rgb(210, 208, 208);
+    border-radius: 9px;
+}
+input::placeholder{
+    color: rgb(140, 138, 138);
+    padding-left: 10px;
+}
+.display img{
+    height: 350px;
+    width: 900px;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.list img{
+    padding: 0;
+    height: 90px;
+    width: 70px;
+}
+.list{
+    padding: 5px;
+    gap: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.item img{
+    width: 90px;
+    height: 90px;
+}
+.item div{
+    height: 100px;
+    width: 100px;
+    border: 1px solid lightgrey;
+}
